@@ -9,8 +9,8 @@ export default function Signup({ setUser }) {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
   const [formData, setFormData] = useState({
-    name: "Prashant Kumar",
-    email: "prashantkumar1@gmail.com",
+    name: "Suraj Kumar",
+    email: "surajkumar1@gmail.com",
     password: "12345678",
     confirmPassword: "12345678",
   });

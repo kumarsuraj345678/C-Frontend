@@ -7,7 +7,7 @@ import { axiosInstance } from "../lib/axios.js";
 export default function Login({setUser}) {
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({
-    email: "prashantkumar1@gmail.com",
+    email: "surajkumar1@gmail.com",
     password: "12345678",
   });
 
